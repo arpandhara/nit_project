@@ -3,3 +3,12 @@
 *.task
 *.crdownload
 Unconfirmed*
+
+# Datasets
+dataset/
+dataset_ucf/
+UCF101/
+UCF-101/
+*.rar
+*.zip
+
